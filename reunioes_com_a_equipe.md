@@ -1,4 +1,4 @@
-# Reunião
+# Reunião com a equipe
 
 Essa página tem o objetivo de apresentar as listas das reuniões realizadas com a equipe do projeto de desenvolvimento do site institucional da SELETA.
 
