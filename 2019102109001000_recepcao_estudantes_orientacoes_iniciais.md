@@ -2,10 +2,10 @@
 
 ## Dados gerais
 
-**Data:** 21/10/2019
-**Horário:** 09h as 10h
-**Local:** Núcleo de tecnologia do IFMS
-**Assunto:** Recepção dos estudantes
+* **Data:** 21/10/2019
+* **Horário:** 09h as 10h
+* **Local:** Núcleo de tecnologia do IFMS
+* **Assunto:** Recepção dos estudantes
 
 ## Ações a serem executadas
 
