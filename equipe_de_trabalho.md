@@ -1,4 +1,4 @@
-# Escala de trabalho do projeto
+# Equipe de trabalho do projeto
 
 ## Equipe
 
@@ -10,7 +10,7 @@ Gabriela do Carmo Barros | Estudante
 Jheniffer Monique Cioca Santos | Estudante
 Mayara Russo Gonçalves | Estudante
 
-## Horário de trabalho no NTIF
+## Escala de trabalho no NTIF
 
 Nome      | Segunda        | Terça          | Quarta    | Quinta         | Sexta
 ----------|----------------|----------------|-----------|----------------|------
