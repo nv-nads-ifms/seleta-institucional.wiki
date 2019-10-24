@@ -5,7 +5,7 @@
 
 ## Documentos gerais
 
-* MODELO DE TERMO DE ADESÃO AO SERVIÇO VOLUNTÁRIO
+* [MODELO DE TERMO DE ADESÃO AO SERVIÇO VOLUNTÁRIO](https://github.com/nv-nads-ifms/seleta-institucional/blob/master/docs/anexo_iv_termo_de_adesao_ao_servico_voluntario.odt)
 
 ## Manuais
 
