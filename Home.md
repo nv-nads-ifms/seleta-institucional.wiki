@@ -1,5 +1,9 @@
 # Bem-vindos WIKI no site institucional seleta!
 
+1. [Reuniões](reunioes)
+
+## Reuniões
+
 Esta wiki deve ser utilizada para registrar todas as reuniões realizadas ao longo do projeto. Sejam reuniões internas sejam externas.
 
 ## Procedimento de registro de reuniões
