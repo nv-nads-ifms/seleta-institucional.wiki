@@ -1,6 +1,6 @@
 # Bem-vindos WIKI no site institucional seleta!
 
-1. [Escala de trabalho](escala_de_trabalho)
+1. [Equipe de trabalho](equipe_de_trabalho)
 2. [Reuniões](reunioes)
 
 ## Documentos gerais
