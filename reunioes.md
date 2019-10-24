@@ -13,9 +13,3 @@ Todo registro de reuniões deve ser composta dos seguintes dados:
 Clique nos links abaixo conforme a necessidade de consulta às reuniões já realizadas:
 * [Reuniões com a equipe](reunioes_com_a_equipe)
 * [Reuniões com o cliente](reunioes_com_o_cliente)
-
-## Referências
-
-1. [Tutorial em inglês da WIKI Markdown](https://www.markdownguide.org/assets/book/markdown-guide.pdf)
-2. [Markdown datasheet](https://rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
-3. [Aprenda Markdown - tutorial em português](https://blog.da2k.com.br/2015/02/08/aprenda-markdown/)
