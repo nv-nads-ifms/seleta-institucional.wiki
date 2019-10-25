@@ -14,7 +14,7 @@ Mayara Russo Gonçalves | Estudante
 
 Nome      | Segunda        | Terça          | Quarta    | Quinta         | Sexta
 ----------|----------------|----------------|-----------|----------------|------
-Carlos    | 07h30 as 11h00 | -ausente-      | -ausente- | 07h30 as 11h00 | 09h as 11h 
-Gabriela  | 07h30 as 11h00 | 07h30 as 11h00 | -ausente- | 07h30 as 11h00 | 09h as 11h 
-Jheniffer | 07h30 as 11h00 | -ausente-      | -ausente- | 07h30 as 11h00 | 09h as 11h 
-Mayara    | 07h30 as 11h00 | -ausente-      | -ausente- | 07h30 as 11h00 | 09h as 11h 
+Carlos    | 07h30 as 11h00 | 08h00 as 11h00 | -ausente- | 07h30 as 11h00 | 09h00 as 11h00 
+Gabriela  | 07h30 as 11h00 | 07h30 as 11h00 | -ausente- | 07h30 as 11h00 | 07h30 as 11h00 
+Jheniffer | 07h30 as 11h00 | -ausente-      | -ausente- | 07h30 as 11h00 | 07h30 as 11h00 
+Mayara    | 07h30 as 11h00 | -ausente-      | -ausente- | 07h30 as 11h00 | 09h00 as 11h00 
